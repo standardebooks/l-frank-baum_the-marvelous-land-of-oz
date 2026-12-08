@@ -31,39 +31,39 @@
 		<dc:title id="title">The Marvelous Land of Oz</dc:title>
 		<meta property="file-as" refines="#title">Marvelous Land of Oz, The</meta>
 		<dc:subject id="subject-1">Oz (Imaginary place)--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-2">Fantasy literature</dc:subject>
-		<dc:subject id="subject-3">Conduct of life--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-4">Friendship--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-5">Voyages and travels--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-6">Magic--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-7">Practical jokes--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-8">Youth--Conduct of life--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-9">Queens--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-10">Kings and rulers--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-11">Witches--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-12">Women soldiers--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">Unknown</meta>
+		<dc:subject id="subject-2">Fantasy literature</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85047145</meta>
+		<dc:subject id="subject-3">Conduct of life--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008100297</meta>
+		<dc:subject id="subject-4">Friendship--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008103472</meta>
+		<dc:subject id="subject-5">Voyages and travels--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2010117633</meta>
+		<dc:subject id="subject-6">Magic--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008107181</meta>
+		<dc:subject id="subject-7">Practical jokes--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">Unknown</meta>
+		<dc:subject id="subject-8">Youth--Conduct of life--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">Unknown</meta>
+		<dc:subject id="subject-9">Queens--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-9">LCSH</meta>
 		<meta property="term" refines="#subject-9">Unknown</meta>
+		<dc:subject id="subject-10">Kings and rulers--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-10">LCSH</meta>
 		<meta property="term" refines="#subject-10">sh2009128067</meta>
+		<dc:subject id="subject-11">Witches--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-11">LCSH</meta>
 		<meta property="term" refines="#subject-11">sh2008113551</meta>
+		<dc:subject id="subject-12">Women soldiers--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-12">LCSH</meta>
 		<meta property="term" refines="#subject-12">Unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
